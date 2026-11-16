@@ -12,7 +12,7 @@ export default function HobbiesLayout({
       <Controls locale="zh" />
       <div className="container">
         <Navbar locale="zh" languageHref="/en/hobbies" />
-        <main lang="zh-Hant">{children}</main>
+        <main id="main-content" lang="zh-Hant">{children}</main>
         <Footer locale="zh" />
       </div>
     </>

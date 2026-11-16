@@ -10,7 +10,7 @@ export default function EnglishBlogLayout({
       <Controls />
       <div className="container">
         <Navbar locale="en" languageHref="/blog" />
-        <main>{children}</main>
+        <main id="main-content">{children}</main>
         <Footer locale="en" />
       </div>
     </>

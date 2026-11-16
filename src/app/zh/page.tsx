@@ -26,12 +26,12 @@ export default function ChineseHome() {
       <Controls locale="zh" />
       <div className="container">
         <Navbar locale="zh" />
-        <main className="home-main">
+        <main id="main-content" className="home-main">
           <Hero locale="zh" />
-          <About locale="zh" />
           <Projects locale="zh" />
           <Experience locale="zh" />
           <Skills locale="zh" />
+          <About locale="zh" />
           <Contact locale="zh" />
         </main>
         <Footer locale="zh" />

@@ -12,7 +12,7 @@ export default function CoursesLayout({
       <Controls locale="zh" />
       <div className="container">
         <Navbar locale="zh" languageHref="/en/courses" />
-        <main lang="zh-Hant">{children}</main>
+        <main id="main-content" lang="zh-Hant">{children}</main>
         <Footer locale="zh" />
       </div>
     </>

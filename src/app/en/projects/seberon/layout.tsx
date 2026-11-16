@@ -10,7 +10,7 @@ export default function EnglishSeberonLayout({
       <Controls />
       <div className="container seberon-container">
         <Navbar locale="en" languageHref="/projects/seberon" />
-        <main>{children}</main>
+        <main id="main-content">{children}</main>
         <Footer locale="en" />
       </div>
     </>

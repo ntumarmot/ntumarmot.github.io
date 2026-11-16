@@ -1,28 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Cinzel, Cormorant_Garamond, Hanken_Grotesk } from "next/font/google";
+import { Archivo, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import "./portfolio-redesign.css";
 
-const cinzel = Cinzel({
+const archivo = Archivo({
   subsets: ["latin"],
-  weight: ["400", "600", "700", "900"],
-  variable: "--font-cinzel",
+  variable: "--font-archivo",
 });
 
-const cormorant = Cormorant_Garamond({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-});
-
-const hanken = Hanken_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-hanken",
+  variable: "--font-space-grotesk",
 });
 
 export const viewport: Viewport = {
-  themeColor: "#f4f1e8",
+  themeColor: "#f7f7f5",
 };
 
 export const metadata: Metadata = {
@@ -44,12 +36,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${cinzel.variable} ${cormorant.variable} ${hanken.variable}`}>
-        {/* Apply saved theme before paint (body exists here) — no flash. */}
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
+      <body
+        className={`${archivo.variable} ${spaceGrotesk.variable}`}
+        suppressHydrationWarning
+      >
+        <a className="skip-link" href="#main-content">Skip to content</a>
+        {/* Restore explicit accessibility preferences before the app paints. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{if(localStorage.getItem('theme')==='dark')document.body.classList.add('dark');var f=parseFloat(localStorage.getItem('fontScale'));if(f>0)document.documentElement.style.setProperty('--font-scale',f);if(localStorage.getItem('style')==='classic')document.body.classList.add('theme-classic')}catch(e){}`,
+            __html: `try{if(localStorage.getItem('theme')==='dark')document.body.classList.add('dark');var f=parseFloat(localStorage.getItem('fontScale'));if(f>0)document.documentElement.style.setProperty('--font-scale',f)}catch(e){}`,
           }}
         />
         {children}

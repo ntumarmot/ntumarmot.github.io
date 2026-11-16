@@ -24,12 +24,12 @@ export default function Home() {
       <Controls />
       <div className="container">
         <Navbar />
-        <main className="home-main">
+        <main id="main-content" className="home-main">
           <Hero />
-          <About />
           <Projects />
           <Experience />
           <Skills />
+          <About />
           <Contact />
         </main>
         <Footer />

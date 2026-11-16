@@ -10,20 +10,22 @@ export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
   const isZh = locale === "zh";
   const home = isZh ? "/zh" : "/";
   const navLinks = [
-    { href: `${home}#education`, label: isZh ? "學歷" : "Education" },
-    { href: `${home}#projects`, label: isZh ? "專案" : "Projects" },
+    { href: `${home}#projects`, label: isZh ? "作品" : "Work" },
     { href: `${home}#experience`, label: isZh ? "經歷" : "Experience" },
-    { href: `${home}#skills`, label: isZh ? "技能" : "Skills" },
-    { href: isZh ? "/courses" : "/en/courses", label: isZh ? "課程" : "Courses" },
-    { href: isZh ? "/hobbies" : "/en/hobbies", label: isZh ? "興趣" : "Hobbies" },
-    { href: isZh ? "/blog" : "/en/blog", label: isZh ? "文章" : "Blog" },
+    { href: isZh ? "/blog" : "/en/blog", label: isZh ? "文章" : "Writing" },
+    { href: `${home}#contact`, label: isZh ? "聯絡" : "Contact" },
   ];
 
   return (
     <header>
       <nav>
-        <Link href={home} className="logo">
-          Oliver Huang
+        <Link
+          href={home}
+          className="logo"
+          aria-label={isZh ? "Oliver Huang 首頁" : "Oliver Huang home"}
+        >
+          <span className="logo-mark" aria-hidden="true">OH</span>
+          <span>Oliver Huang</span>
         </Link>
         <div className="nav-links">
           {navLinks.map((link) => (

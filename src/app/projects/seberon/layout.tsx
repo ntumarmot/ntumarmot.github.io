@@ -12,7 +12,7 @@ export default function SeberonLayout({
       <Controls locale="zh" />
       <div className="container seberon-container">
         <Navbar locale="zh" languageHref="/en/projects/seberon" />
-        <main lang="zh-Hant">{children}</main>
+        <main id="main-content" lang="zh-Hant">{children}</main>
         <Footer locale="zh" />
       </div>
     </>

@@ -8,22 +8,20 @@ export default function About({ locale = "en" }: { locale?: SiteLocale }) {
 
   return (
     <section id="education">
-      <h2 className="section-title">{isZh ? "學歷" : "Education"}</h2>
+      <div className="section-heading compact-heading">
+        <p className="section-eyebrow">{isZh ? "學歷" : "Education"}</p>
+        <h2 className="section-title">{edu.school}</h2>
+      </div>
 
-      <div className="experience-item">
-        <div className="exp-header">
-          <span className="exp-date">{edu.period}</span>
-          <h3>{edu.school}</h3>
+      <div className="education-card">
+        <div className="education-summary">
+          <p className="exp-date">{edu.period}</p>
+          <h3>{edu.degree}</h3>
+          <p className="exp-org">{edu.location}</p>
+          <p className="education-gpa">GPA {edu.gpa}</p>
         </div>
-        <p className="exp-org">
-          {edu.degree} · {edu.location}
-        </p>
-        <ul className="exp-details">
-          <li>GPA：{edu.gpa}</li>
-          <li>{edu.highlight}</li>
-        </ul>
-
-        <div className="inline-group">
+        <div className="education-details">
+          <p>{edu.highlight}</p>
           <h3>{isZh ? "修習課程" : "Coursework"}</h3>
           <ul className="inline-list">
             {edu.courses.map((course) => (

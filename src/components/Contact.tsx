@@ -7,24 +7,22 @@ export default function Contact({ locale = "en" }: { locale?: SiteLocale }) {
   const info = isZh ? personalInfoZh : personalInfo;
   return (
     <section id="contact">
-      <h2 className="section-title">{isZh ? "聯絡方式" : "Contact"}</h2>
-      <p className="bio-text">
-        {isZh
-          ? "歡迎實習、研究合作，以及最佳化、資料科學或相關主題的交流。可以寄信到 "
-          : "Open to internship opportunities, research collaborations, and conversations about optimization, data science, or related work. Reach me at "}
-        <a href={`mailto:${info.email}`}>{info.email}</a>{isZh ? "。" : "."}
-      </p>
-      <p className="links">
-        <a href={info.github} target="_blank" rel="noopener noreferrer">
-          GitHub
-        </a>
-        {"  ·  "}
-        <a href={info.linkedin} target="_blank" rel="noopener noreferrer">
-          LinkedIn
-        </a>
-        {"  ·  "}
-        {info.location}
-      </p>
+      <div className="contact-panel">
+        <p className="section-eyebrow">{isZh ? "聯絡" : "Contact"}</p>
+        <h2 className="section-title">
+          {isZh ? "有值得一起解的問題嗎？" : "Have an interesting problem to solve?"}
+        </h2>
+        <p>
+          {isZh
+            ? "歡迎實習、研究合作，以及最佳化、資料科學或相關主題的交流。"
+            : "Open to internships, research collaborations, and conversations about optimization, data science, or related work."}
+        </p>
+        <div className="contact-actions">
+          <a className="button button-primary" href={`mailto:${info.email}`}>{info.email}</a>
+          <a href={info.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href={info.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
     </section>
   );
 }

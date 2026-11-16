@@ -7,33 +7,36 @@ export default function Experience({ locale = "en" }: { locale?: SiteLocale }) {
   const items = isZh ? experienceZh : experience;
   return (
     <section id="experience">
-      <h2 className="section-title">{isZh ? "經歷" : "Experience"}</h2>
+      <div className="section-heading">
+        <p className="section-eyebrow">{isZh ? "經歷" : "Experience"}</p>
+        <h2 className="section-title">
+          {isZh ? "在研究、教學與實作中持續累積。" : "Learning through research, teaching, and practice."}
+        </h2>
+      </div>
 
-      {items.map((item) => (
-        <div key={item.org} className="experience-item">
-          <div className="exp-header">
-            <span className="exp-date">{item.period}</span>
-            <h3>{item.org}</h3>
-          </div>
-          <p className="exp-org">
-            {item.role} · {item.location}
-          </p>
-          {item.bullets.length > 0 && (
-            <ul className="exp-details">
-              {item.bullets.map((bullet, i) => (
-                <li key={i}>{bullet}</li>
-              ))}
-            </ul>
-          )}
-          {"resourceUrl" in item && typeof item.resourceUrl === "string" && (
-            <p className="experience-resource">
-              <a href={item.resourceUrl} target="_blank" rel="noopener noreferrer">
-                {isZh ? "課程補充教材（GitHub）" : "Supplementary course materials (GitHub)"}
-              </a>
-            </p>
-          )}
-        </div>
-      ))}
+      <div className="experience-list">
+        {items.map((item) => (
+          <article key={item.org} className="experience-item">
+            <p className="exp-date">{item.period}</p>
+            <div className="experience-content">
+              <h3>{item.org}</h3>
+              <p className="exp-org">{item.role} · {item.location}</p>
+              {item.bullets.length > 0 && (
+                <ul className="exp-details">
+                  {item.bullets.map((bullet, i) => <li key={i}>{bullet}</li>)}
+                </ul>
+              )}
+              {"resourceUrl" in item && typeof item.resourceUrl === "string" && (
+                <p className="experience-resource">
+                  <a href={item.resourceUrl} target="_blank" rel="noopener noreferrer">
+                    {isZh ? "課程補充教材（GitHub）" : "Supplementary course materials (GitHub)"}
+                  </a>
+                </p>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }

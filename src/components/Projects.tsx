@@ -8,62 +8,61 @@ export default function Projects({ locale = "en" }: { locale?: SiteLocale }) {
   const items = isZh ? projectsZh : projects;
   return (
     <section id="projects">
-      <h2 className="section-title">{isZh ? "精選專案" : "Selected work"}</h2>
+      <div className="section-heading">
+        <p className="section-eyebrow">{isZh ? "作品" : "Selected work"}</p>
+        <h2 className="section-title">
+          {isZh ? "把方法做成真正可用的成果。" : "Turning methods into useful outcomes."}
+        </h2>
+      </div>
 
-      {items.map((project, index) => (
-        <div key={project.id} className="experience-item">
-          <div className="exp-header">
-            <span className="exp-date">
-              {project.period} · {project.status}
-            </span>
-            <h3>
-              <span className="project-index" aria-hidden="true">
-                {String(index + 1).padStart(2, "0")}
+      <div className="project-grid">
+        {items.map((project, index) => (
+          <article
+            key={project.id}
+            className={`project-card${index === 0 ? " project-card-featured" : ""}`}
+          >
+            <div className="project-meta">
+              <span>{String(index + 1).padStart(2, "0")}</span>
+              <span className={`project-status status-${project.statusColor}`}>
+                {project.status}
               </span>
-              {project.title}
-            </h3>
-          </div>
-          <p className="exp-org">{project.subtitle}</p>
+            </div>
+            <p className="project-period">{project.period}</p>
+            <h3>{project.title}</h3>
+            <p className="project-subtitle">{project.subtitle}</p>
+            <p className="project-description">{project.description}</p>
 
-          <ul className="exp-details">
-            {project.bullets.map((bullet, i) => (
-              <li key={i}>{bullet}</li>
-            ))}
-          </ul>
-
-          <div className="inline-group">
-            <ul className="inline-list">
-              {project.tags.map((tag) => (
-                <li key={tag}>{tag}</li>
-              ))}
+            <ul className="project-tags" aria-label={isZh ? "使用技術" : "Technologies used"}>
+              {project.tags.map((tag) => <li key={tag}>{tag}</li>)}
             </ul>
-          </div>
 
-          {(project.caseStudy || project.github || project.demo) && (
-            <p className="links">
-              {project.caseStudy && (
-                <Link
-                  href={isZh ? project.caseStudy : "/en/projects/seberon"}
-                >
-                  {isZh ? "查看專案介紹" : "Project case study"}
-                </Link>
-              )}
-              {project.caseStudy && (project.github || project.demo) && "  ·  "}
-              {project.github && (
-                <a href={project.github} target="_blank" rel="noopener noreferrer">
-                  GitHub
-                </a>
-              )}
-              {project.github && project.demo && "  ·  "}
-              {project.demo && (
-                <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                  {isZh ? "線上展示" : "Live demo"}
-                </a>
-              )}
-            </p>
-          )}
-        </div>
-      ))}
+            <details className="project-details">
+              <summary>{isZh ? "查看工作內容" : "View project details"}</summary>
+              <ul>
+                {project.bullets.map((bullet, i) => <li key={i}>{bullet}</li>)}
+              </ul>
+            </details>
+
+            {(project.caseStudy || project.github || project.demo) && (
+              <div className="project-links">
+                {project.caseStudy && (
+                  <Link href={isZh ? project.caseStudy : "/en/projects/seberon"}>
+                    {isZh ? "專案介紹" : "Case study"}
+                  </Link>
+                )}
+                {project.github && (
+                  <a href={project.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+                )}
+                {project.demo && (
+                  <a href={project.demo} target="_blank" rel="noopener noreferrer">
+                    {isZh ? "線上展示" : "Live demo"}
+                  </a>
+                )}
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
     </section>
   );
 }
