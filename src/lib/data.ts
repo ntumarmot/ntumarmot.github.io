@@ -61,7 +61,11 @@ export const experience = [
     role: "Technical Department · Teaching Team Member",
     period: "July 2026 – Feb. 2027",
     location: "Taipei, Taiwan",
-    bullets: [],
+    bullets: [
+      "Designed and taught a hands-on RAG workshop that turned raw PDFs into a traceable retrieval pipeline, guiding members from text chunking and embeddings to evidence-grounded AI answers.",
+    ],
+    resourceUrl: "/en/courses/rag",
+    resourceLabel: "Explore the RAG workshop",
   },
   {
     org: "NTU Mystery Club",
@@ -176,6 +180,6 @@ export const skills = {
   languages: [
     { lang: "Mandarin", level: "Native", flag: "🇹🇼" },
     { lang: "English", level: "Fluent · TOEIC 940 · TOEFL 103", flag: "🇺🇸" },
-    { lang: "Japanese", level: "Beginner", flag: "🇯🇵" },
+    { lang: "Japanese", level: "N5", flag: "🇯🇵" },
   ],
 };

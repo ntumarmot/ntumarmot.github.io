@@ -61,7 +61,11 @@ export const experienceZh = [
     role: "技術部教學組組員",
     period: "2026 年 7 月－2027 年 2 月",
     location: "臺灣臺北",
-    bullets: [],
+    bullets: [
+      "設計並講授 RAG 技術社課，帶領社員把原始 PDF 轉成可追溯的文件檢索流程，從文字切割、Embedding、向量搜尋一路做到有依據的 AI 回答。",
+    ],
+    resourceUrl: "/courses/rag",
+    resourceLabel: "查看 RAG 技術社課",
   },
   {
     org: "臺大推理小說研究社",
