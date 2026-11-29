@@ -3,7 +3,7 @@ export const personalInfo = {
   nameZh: "黃元翔",
   nickname: "Oliver",
   title: "Information Management Student",
-  subtitle: "Operations Research · Data Science · Software Engineering",
+  subtitle: "Operations Research · Data Science · Machine Learning · Deep Learning · Software Engineering",
   university: "National Taiwan University",
   email: "oliver20050304@gmail.com",
   location: "Taipei, Taiwan",
@@ -16,8 +16,8 @@ export const personalInfo = {
 export const education = [
   {
     school: "National Taiwan University",
-    degree: "Bachelor of Science in Information Management",
-    period: "Sep. 2023 – June 2027",
+    degree: "Bachelor of Business Administration in Information Management (BBA in Information Management)",
+    period: "Sep. 2023 – Jan. 2027 (expected, early graduation)",
     location: "Taipei, Taiwan",
     gpa: "3.86 / 4.3 (overall)",
     courses: [
@@ -29,6 +29,11 @@ export const education = [
       "Database Management",
       "Linear Algebra",
       "Statistics",
+      "Introduction to Text Mining",
+      "Information Retrieval and Text Mining",
+      "Machine Learning: Engineering Applications and Techniques",
+      "Data Analysis and Machine Learning with Python",
+      "Web App Development",
     ],
     highlight: "Strengths in data science, operations research, and information retrieval",
   },
@@ -37,13 +42,14 @@ export const education = [
 export const experience = [
   {
     org: "Taiwan Academy of Banking and Finance",
-    role: "AI Intern",
+    role: "Intern, FinTech Development Center, Financial Research Institute",
     period: "Jun. 2026 – Aug. 2026",
     location: "Taipei, Taiwan",
     bullets: [
-      "Developed an AI chatbot for financial exam preparation using Retrieval-Augmented Generation (RAG).",
-      "Built and optimized document retrieval pipelines to improve the chatbot's ability to answer finance-related questions.",
-      "Processed financial exam materials and knowledge sources to support accurate and context-aware responses.",
+      "Contributed to the academy's customer-service RAG architecture; audited hundreds of FAQ entries and helped define routing among verbatim answers, constrained generation, and human handoff.",
+      "Took over FinTutor for financial certification practice: moved to the official question bank, focused the tutor on single-question explanations, and added safeguards, a mobile layout, and handoff documentation.",
+      "Improved aptitude-test clustering by separating overall score level from each person's relative trait profile, producing more stable and interpretable clusters.",
+      "Designed and delivered two sessions on ChatGPT Work, skills, and prompt writing for approximately 20 non-technical employees.",
     ],
   },
   {
@@ -53,6 +59,7 @@ export const experience = [
     location: "Taipei, Taiwan",
     bullets: [
       "Supported more than 60 first-year students with little to no prior programming experience in building foundational C++ programming and problem-solving skills.",
+      "Served as one of two teaching assistants in weekly classes, answering questions and helping prepare test cases, grade assignments and exams, and invigilate.",
     ],
     resourceUrl: "https://github.com/ntumarmot/PD-tutorials",
   },
@@ -63,6 +70,7 @@ export const experience = [
     location: "Taipei, Taiwan",
     bullets: [
       "Designed and taught a hands-on RAG workshop that turned raw PDFs into a traceable retrieval pipeline, guiding members from text chunking and embeddings to evidence-grounded AI answers.",
+      "Helped students with technical questions during AI Club lectures.",
     ],
     resourceUrl: "/en/courses/rag",
     resourceLabel: "Explore the RAG workshop",
@@ -73,7 +81,7 @@ export const experience = [
     period: "Mar. 2025 – Present",
     location: "Taipei, Taiwan",
     bullets: [
-      "Designed promotional materials including social media content to enhance club visibility.",
+      "Designed promotional graphics for club meetings approximately every two weeks during academic semesters.",
       "Managed and maintained the club's public image through consistent visual branding.",
     ],
   },
@@ -135,8 +143,7 @@ export const projects = [
     bullets: [
       "Conducted mixed-methods research (Online Survey n=84, Email Interviews n=5) on cognitive decision-making styles in navigation tools.",
       "Performed data wrangling and statistical analysis using single and multiple linear regression models to evaluate behavioral traits.",
-      "Identified statistically significant correlation (p < 0.05): Maximizers evaluate multiple routes more frequently.",
-      "Concluded that highly structured digital recommendation systems standardize user behavior, reducing cognitive load and choice paralysis.",
+      "Found that multiple-choice frequency was the only significant variable in the individual regressions; documented that the overall multiple regression model was not statistically significant.",
     ],
     tags: ["Python", "Statistical Analysis", "Regression", "HCI", "Research"],
     icon: "🗺️",
@@ -174,12 +181,12 @@ export const skills = {
     { name: "SQL", level: 75 },
     { name: "Java", level: 60 },
   ],
-  tools: ["Git", "GitHub", "GitLab", "Notion", "Markdown", "HackMD"],
+  tools: ["Git", "GitHub", "GitLab", "uv", "Notion", "Markdown", "HackMD"],
   aiTools: ["Codex", "Claude Code"],
-  packages: ["NumPy", "Pandas", "Gurobi"],
+  packages: ["NumPy", "Pandas", "scikit-learn", "NLTK", "Matplotlib", "Gurobi"],
   languages: [
     { lang: "Mandarin", level: "Native", flag: "🇹🇼" },
     { lang: "English", level: "Fluent · TOEIC 940 · TOEFL 103", flag: "🇺🇸" },
-    { lang: "Japanese", level: "N5", flag: "🇯🇵" },
+    { lang: "Japanese", level: "JLPT N5 · Listening 60/60", flag: "🇯🇵" },
   ],
 };

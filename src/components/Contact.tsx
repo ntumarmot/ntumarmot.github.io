@@ -19,6 +19,7 @@ export default function Contact({ locale = "en" }: { locale?: SiteLocale }) {
         </p>
         <div className="contact-actions">
           <a className="button button-primary" href={`mailto:${info.email}`}>{info.email}</a>
+          <a href={`tel:${info.phone}`}>{info.phone}</a>
           <a href={info.github} target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href={info.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>

@@ -25,6 +25,9 @@ export default function Hero({ locale = "en" }: { locale?: SiteLocale }) {
           <a className="button button-primary" href="#projects">
             {isZh ? "查看代表作品" : "View selected work"}
           </a>
+          <a className="button button-secondary" href="/resume/Oliver-Huang-Resume.pdf" download>
+            {isZh ? "下載履歷 PDF" : "Download résumé (PDF)"}
+          </a>
           <a className="button button-secondary" href={`mailto:${info.email}`}>
             {isZh ? "寄信給我" : "Email me"}
           </a>

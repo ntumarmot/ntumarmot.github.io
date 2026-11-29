@@ -14,7 +14,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#f7f7f5",
+  themeColor: "#f7f5f0",
 };
 
 export const metadata: Metadata = {

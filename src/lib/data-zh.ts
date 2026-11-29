@@ -3,7 +3,7 @@ export const personalInfoZh = {
   nameZh: "Yuan-Hsiang Huang",
   nickname: "Oliver",
   title: "資訊管理學系學生",
-  subtitle: "作業研究 · 資料科學 · 軟體工程",
+  subtitle: "作業研究 · 資料科學 · 機器學習 · 深度學習 · 軟體工程",
   university: "國立臺灣大學",
   email: "oliver20050304@gmail.com",
   location: "臺灣臺北",
@@ -16,8 +16,8 @@ export const personalInfoZh = {
 export const educationZh = [
   {
     school: "國立臺灣大學",
-    degree: "資訊管理學系理學士",
-    period: "2023 年 9 月－2027 年 6 月",
+    degree: "資訊管理學系學士（BBA）",
+    period: "2023 年 9 月－預計 2027 年 1 月（提前畢業）",
     location: "臺灣臺北",
     gpa: "3.86 / 4.3 (overall)",
     courses: [
@@ -29,6 +29,11 @@ export const educationZh = [
       "資料庫管理",
       "線性代數",
       "統計學",
+      "文字探勘導論",
+      "資訊檢索與文字探勘",
+      "機器學習工程與技法",
+      "Python 資料分析與機器學習",
+      "網頁應用程式開發",
     ],
     highlight: "擅長資料科學、作業研究、資訊檢索",
   },
@@ -37,13 +42,14 @@ export const educationZh = [
 export const experienceZh = [
   {
     org: "台灣金融研訓院",
-    role: "AI 實習生",
+    role: "金融研究所金融科技發展中心實習生",
     period: "2026 年 6 月－2026 年 8 月",
     location: "臺灣臺北",
     bullets: [
-      "運用檢索增強生成（RAG）技術，開發金融證照考試準備用的 AI 聊天機器人。",
-      "建立並最佳化文件檢索流程，提升系統回答金融問題時找到正確資料的能力。",
-      "整理金融考試教材與知識來源，讓系統能根據相關上下文產生較準確的回答。",
+      "參與院內 AI 客服的檢索增強生成（RAG）架構設計；盤點數百筆 FAQ，協助定義逐字回覆、受限生成與轉人工的分流規則。",
+      "接手金融證照練習平台 FinTutor，改用正式題庫，將 AI 導師聚焦於單題講解，並加入安全防護、手機版與交接文件。",
+      "調整適性測驗分群流程，區分整體分數水準與各特質的相對強弱，得到更穩定、容易解釋的分群。",
+      "為約 20 位非技術背景同仁設計並講授兩場 ChatGPT Work、skills 與提示撰寫課程。",
     ],
   },
   {
@@ -53,6 +59,7 @@ export const experienceZh = [
     location: "臺灣臺北",
     bullets: [
       "協助超過 60 位幾乎沒有程式經驗的大一學生，建立 C++ 程式設計與解題基礎。",
+      "擔任課程兩位助教之一，在每週課堂解答問題，並協助準備測資、批改作業與考試及監考。",
     ],
     resourceUrl: "https://github.com/ntumarmot/PD-tutorials",
   },
@@ -63,6 +70,7 @@ export const experienceZh = [
     location: "臺灣臺北",
     bullets: [
       "設計並講授 RAG 技術社課，帶領社員把原始 PDF 轉成可追溯的文件檢索流程，從文字切割、Embedding、向量搜尋一路做到有依據的 AI 回答。",
+      "在社課中協助社員解答技術問題。",
     ],
     resourceUrl: "/courses/rag",
     resourceLabel: "查看 RAG 技術社課",
@@ -73,7 +81,7 @@ export const experienceZh = [
     period: "2025 年 3 月－至今",
     location: "臺灣臺北",
     bullets: [
-      "設計社群媒體等宣傳素材，提升社團的能見度。",
+      "學期間約每兩週為社團聚會設計社群宣傳圖，提升社團的能見度。",
       "透過一致的視覺風格，維護社團對外形象。",
     ],
   },
@@ -132,8 +140,7 @@ export const projectsZh = [
     bullets: [
       "以線上問卷（n=84）與電子郵件訪談（n=5），研究導航工具中的認知決策風格。",
       "整理資料並使用簡單與多元線性迴歸模型，分析不同使用行為。",
-      "發現具統計顯著性的關聯（p < 0.05）：最大化傾向較高的使用者會更常比較多條路線。",
-      "研究顯示，高度結構化的數位推薦系統會讓使用行為趨於一致，並減少認知負擔與選擇困難。",
+      "個別迴歸中，導航行為的多選頻率是唯一達顯著水準的變數；整體多元迴歸模型未達統計顯著。",
     ],
     tags: ["Python", "統計分析", "迴歸", "HCI", "研究"],
     icon: "🗺️",
@@ -170,12 +177,12 @@ export const skillsZh = {
     { name: "SQL", level: 75 },
     { name: "Java", level: 60 },
   ],
-  tools: ["Git", "GitHub", "GitLab", "Notion", "Markdown", "HackMD"],
+  tools: ["Git", "GitHub", "GitLab", "uv", "Notion", "Markdown", "HackMD"],
   aiTools: ["Codex", "Claude Code"],
-  packages: ["NumPy", "Pandas", "Gurobi"],
+  packages: ["NumPy", "Pandas", "scikit-learn", "NLTK", "Matplotlib", "Gurobi"],
   languages: [
     { lang: "中文", level: "母語", flag: "🇹🇼" },
     { lang: "英文", level: "流利 · TOEIC 940 · TOEFL 103", flag: "🇺🇸" },
-    { lang: "日文", level: "初學", flag: "🇯🇵" },
+    { lang: "日文", level: "JLPT N5 · 聽力 60/60", flag: "🇯🇵" },
   ],
 };

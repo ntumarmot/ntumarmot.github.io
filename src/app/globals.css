@@ -466,8 +466,8 @@ section {
 }
 
 .seberon-case {
-  --seberon-navy: #17324a;
-  --seberon-green: #326753;
+  --seberon-navy: #171717;
+  --seberon-green: #4a4a4a;
   --seberon-soft: color-mix(in srgb, var(--accent) 7%, var(--bg));
   padding-bottom: 2rem;
 }
@@ -548,7 +548,7 @@ section {
 
 .seberon-hero .seberon-eyebrow,
 .seberon-contribution-hero .seberon-eyebrow {
-  color: #efad81;
+  color: #eeeeee;
 }
 
 .seberon-lead {
@@ -560,7 +560,7 @@ section {
 
 .seberon-meta {
   margin-top: 1.5rem;
-  color: #bcb5ab;
+  color: #c6c6c6;
   font-size: 0.9rem;
 }
 
@@ -848,9 +848,7 @@ section {
   padding: clamp(2.5rem, 7vw, 5.5rem);
   color: #fff;
   border-radius: 1.5rem;
-  background:
-    radial-gradient(circle at 86% 15%, rgb(180 80 42 / 42%), transparent 20rem),
-    linear-gradient(135deg, #211f1c, var(--seberon-navy));
+  background: #111111;
 }
 
 .seberon-contribution-hero .seberon-lead {
@@ -948,7 +946,7 @@ section {
   place-items: center;
   color: var(--seberon-navy);
   border-radius: 0.65rem;
-  background: #efad81;
+  background: #eeeeee;
   font-size: 0.78rem;
   font-weight: 700;
 }
@@ -959,7 +957,7 @@ section {
 }
 
 .seberon-contribution > header p {
-  color: #cfc9c0;
+  color: #d0d0d0;
   font-size: 0.86rem;
 }
 
@@ -1223,32 +1221,35 @@ body.party .exp-date {
 }
 
 @keyframes rainbow {
-  0%   { color: #ff6b6b; }
-  20%  { color: #ffa94d; }
-  40%  { color: #51cf66; }
-  60%  { color: #339af0; }
-  80%  { color: #cc5de8; }
-  100% { color: #ff6b6b; }
+  0%, 100% { color: #111111; }
+  50% { color: #777777; }
 }
 
 @keyframes bgCycle {
-  0%   { background: #fff5f5; }
-  25%  { background: #f3ffe3; }
-  50%  { background: #e7f5ff; }
-  75%  { background: #faf4ff; }
-  100% { background: #fff5f5; }
+  0%, 100% { background: #ffffff; }
+  50% { background: #f1f1f1; }
 }
 
 body.dark.party {
   animation-name: bgCycleDark;
 }
 
+body.dark.party h1,
+body.dark.party h3,
+body.dark.party .section-title,
+body.dark.party a,
+body.dark.party .exp-date {
+  animation-name: grayscaleDark;
+}
+
+@keyframes grayscaleDark {
+  0%, 100% { color: #f5f5f5; }
+  50% { color: #a0a0a0; }
+}
+
 @keyframes bgCycleDark {
-  0%   { background: #2a1a1a; }
-  25%  { background: #1a2a1a; }
-  50%  { background: #1a1a2a; }
-  75%  { background: #2a1a2a; }
-  100% { background: #2a1a1a; }
+  0%, 100% { background: #0b0b0b; }
+  50% { background: #1b1b1b; }
 }
 
 /* Mobile ----------------------------------------------------------- */
@@ -2191,7 +2192,7 @@ footer {
 .seberon-contribution > header > span {
   border: 2px solid var(--rule);
   background: var(--accent);
-  color: #1f2812;
+  color: #111111;
   box-shadow: 3px 3px 0 var(--shadow);
 }
 

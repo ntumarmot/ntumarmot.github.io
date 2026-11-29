@@ -26,10 +26,10 @@ export default function Home() {
         <Navbar />
         <main id="main-content" className="home-main">
           <Hero />
+          <About />
           <Projects />
           <Experience />
           <Skills />
-          <About />
           <Contact />
         </main>
         <Footer />
