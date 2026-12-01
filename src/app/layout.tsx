@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Archivo, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import "./portfolio-redesign.css";
+import "./island-home.css";
 
 const archivo = Archivo({
   subsets: ["latin"],

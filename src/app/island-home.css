@@ -1,0 +1,625 @@
+/* The island is an illustrated navigation surface. Portfolio sections remain below it. */
+.island-home.container {
+  --island-ink: #164b4a;
+  --island-deep: #145b59;
+  --island-paper: #f7fcf3;
+  --island-line: rgb(22 75 74 / 16%);
+  max-width: none;
+  padding-inline: 0;
+  background: var(--bg);
+}
+
+.island-home header {
+  position: absolute;
+  z-index: 20;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.1rem clamp(1.25rem, 4vw, 4.5rem) 0;
+}
+
+.island-home header nav {
+  max-width: 100rem;
+  min-height: 3.5rem;
+  margin-inline: auto;
+  padding: 0;
+  border: 0;
+}
+
+.island-home .logo,
+.island-home .nav-links a {
+  color: var(--island-ink);
+}
+
+.island-home .logo {
+  gap: 0.65rem;
+  font-size: 0.94rem;
+  letter-spacing: -0.015em;
+}
+
+.island-home .logo-mark {
+  width: 2.55rem;
+  height: 2.55rem;
+  color: #f4fbef;
+  border-radius: 0.75rem;
+  background: var(--island-deep);
+}
+
+.island-home .nav-links {
+  gap: 0.2rem;
+  padding: 0.3rem;
+  border: 1px solid rgb(255 255 255 / 72%);
+  border-radius: 999px;
+  background: rgb(247 252 243 / 85%);
+  box-shadow: 0 9px 32px rgb(27 92 88 / 9%);
+  backdrop-filter: blur(16px);
+}
+
+.island-home .nav-links a {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.85rem;
+  border: 0;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  text-decoration: none;
+}
+
+.island-home .nav-links a:hover,
+.island-home .nav-links a:focus-visible {
+  color: #fff;
+  background: var(--island-deep);
+}
+
+.island-home .nav-links .language-link {
+  border-radius: 999px;
+  background: rgb(31 107 103 / 9%);
+}
+
+.island-home .home-main > #top.island-hero {
+  position: relative;
+  display: block;
+  min-height: 0;
+  margin: 0 0 clamp(3.5rem, 6vw, 6rem);
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ccece9, #78d2d5 75%, #bfeae1);
+  color: var(--island-ink);
+}
+
+.island-intro {
+  position: absolute;
+  z-index: 5;
+  top: clamp(6.4rem, 8.5vw, 9rem);
+  left: clamp(1.25rem, 4vw, 4.5rem);
+  width: min(27rem, 31vw);
+  padding: clamp(1.1rem, 2vw, 1.75rem);
+  border: 1px solid rgb(255 255 255 / 62%);
+  border-radius: 1.25rem;
+  background: rgb(245 253 245 / 85%);
+  box-shadow: 0 18px 55px rgb(26 99 98 / 12%);
+  backdrop-filter: blur(15px);
+}
+
+.island-eyebrow,
+.island-map-kicker {
+  margin: 0 0 0.75rem;
+  color: #315e58;
+  font-family: var(--font-code);
+  font-size: 0.68rem;
+  font-weight: 750;
+  letter-spacing: 0.16em;
+  line-height: 1.5;
+}
+
+.island-intro h1 {
+  max-width: 12ch;
+  margin: 0;
+  color: #123e3c;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 3.25vw, 4.3rem);
+  font-weight: 620;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.island-lead {
+  max-width: 31rem;
+  margin: 1rem 0 0;
+  color: #315b58;
+  font-size: clamp(0.92rem, 1.1vw, 1.02rem);
+  line-height: 1.65;
+}
+
+.island-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1rem;
+  margin-top: 1.25rem;
+}
+
+.island-primary-link,
+.island-text-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.island-primary-link {
+  padding: 0.65rem 1rem;
+  color: #fff;
+  border-radius: 0.55rem;
+  background: var(--island-deep);
+}
+
+.island-primary-link:hover {
+  color: #fff;
+  background: #0e4443;
+}
+
+.island-text-link {
+  color: #174d4a;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.island-text-link:hover {
+  color: #0e4443;
+}
+
+.island-intro-note {
+  display: none;
+}
+
+.island-map {
+  position: relative;
+  width: min(100%, 110rem);
+  margin: 0 auto;
+  scroll-margin-top: 2rem;
+}
+
+.island-scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1672 / 941;
+  isolation: isolate;
+}
+
+.island-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+}
+
+.island-marker {
+  position: absolute;
+  z-index: 3;
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0.8rem 0.45rem 0.5rem;
+  color: var(--island-ink);
+  border: 1px solid rgb(255 255 255 / 80%);
+  border-radius: 999px;
+  background: rgb(250 255 247 / 95%);
+  box-shadow: 0 5px 20px rgb(20 70 59 / 15%);
+  font-size: 0.82rem;
+  font-weight: 750;
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+
+.island-marker:hover,
+.island-marker.is-active,
+.island-marker:focus-visible {
+  color: #fff;
+  background: var(--island-deep);
+  box-shadow: 0 9px 27px rgb(20 70 59 / 25%);
+  transform: translate(-50%, -56%);
+}
+
+.island-marker-number {
+  display: inline-grid;
+  width: 1.75rem;
+  height: 1.75rem;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(28 94 90 / 10%);
+  font-family: var(--font-code);
+  font-size: 0.65rem;
+}
+
+.island-marker:hover .island-marker-number,
+.island-marker.is-active .island-marker-number,
+.island-marker:focus-visible .island-marker-number {
+  background: rgb(255 255 255 / 17%);
+}
+
+.island-marker-arrow {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.island-marker-education { left: 42%; top: 23%; }
+.island-marker-projects { left: 70%; top: 28%; }
+.island-marker-experience { left: 26%; top: 61%; }
+.island-marker-writing { left: 73%; top: 61%; }
+
+.island-scene-caption {
+  position: absolute;
+  z-index: 2;
+  right: clamp(1.5rem, 4vw, 4rem);
+  bottom: 10.5%;
+  color: #164b4a;
+  font-family: var(--font-code);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.island-map-footer {
+  position: absolute;
+  z-index: 4;
+  bottom: 1.4rem;
+  left: 50%;
+  display: flex;
+  width: min(55rem, calc(100% - 3rem));
+  align-items: center;
+  gap: 1.4rem;
+  padding: 0.65rem 0.85rem 0.65rem 1.2rem;
+  border: 1px solid rgb(255 255 255 / 80%);
+  border-radius: 0.85rem;
+  background: rgb(249 255 248 / 92%);
+  box-shadow: 0 12px 38px rgb(27 92 88 / 12%);
+  backdrop-filter: blur(14px);
+  transform: translateX(-50%);
+}
+
+.island-map-heading {
+  flex: 0 0 11rem;
+  border-right: 1px solid var(--island-line);
+}
+
+.island-map-kicker {
+  display: block;
+  margin: 0;
+  font-size: 0.58rem;
+}
+
+.island-map-heading p {
+  margin: 0.15rem 0 0;
+  color: #315b58;
+  font-size: 0.75rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.island-index {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.island-index a {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.45rem;
+  color: var(--island-ink);
+  border-radius: 0.45rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.island-index a:hover,
+.island-index a:focus-visible,
+.island-index a.is-active {
+  color: #fff;
+  background: var(--island-deep);
+}
+
+.island-index a span {
+  font-family: var(--font-code);
+  font-size: 0.62rem;
+  opacity: 0.7;
+}
+
+.island-selection {
+  position: absolute;
+  z-index: 4;
+  right: clamp(1.25rem, 4vw, 4rem);
+  bottom: 6.25rem;
+  display: grid;
+  gap: 0.2rem;
+  max-width: 20rem;
+  margin: 0;
+  padding: 0.7rem 0.95rem;
+  color: var(--island-ink);
+  border: 1px solid rgb(255 255 255 / 64%);
+  border-radius: 0.7rem;
+  background: rgb(249 255 248 / 87%);
+  box-shadow: 0 8px 28px rgb(27 92 88 / 10%);
+  font-size: 0.72rem;
+  line-height: 1.35;
+}
+
+.island-selection span {
+  font-weight: 800;
+}
+
+.island-profile-strip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) auto;
+  gap: clamp(1rem, 3vw, 3rem);
+  align-items: center;
+  padding: 1.1rem clamp(1.25rem, 4vw, 4.5rem);
+  border-top: 1px solid rgb(255 255 255 / 35%);
+  background: #eaf6ee;
+}
+
+.island-profile-strip p {
+  min-width: 0;
+  margin: 0;
+  color: #22534f;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.island-profile-strip p span {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: #426f69;
+  font-family: var(--font-code);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.island-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.85rem;
+}
+
+.island-profile-links a {
+  color: #164b4a;
+  font-size: 0.75rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.island-profile-links a:hover {
+  text-decoration: underline;
+}
+
+.island-home .home-main > section:not(#top) {
+  width: min(74rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.island-home footer {
+  width: min(74rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+@media (max-width: 1100px) {
+  .island-intro {
+    top: 6.2rem;
+    width: min(24rem, 36vw);
+  }
+
+  .island-intro h1 {
+    font-size: clamp(2.1rem, 3.5vw, 3.3rem);
+  }
+
+  .island-map-footer {
+    width: min(48rem, calc(100% - 2rem));
+  }
+
+  .island-map-heading {
+    display: none;
+  }
+}
+
+@media (max-width: 1180px) {
+  .island-home header {
+    position: relative;
+    padding-bottom: 0.8rem;
+    background: #ccece9;
+  }
+
+  .island-home .logo,
+  .island-home .nav-links {
+    width: auto;
+  }
+
+  .island-home .home-main > #top.island-hero {
+    display: block;
+  }
+
+  .island-intro {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: auto;
+    max-width: 42rem;
+    padding: 2rem clamp(1.25rem, 4vw, 3rem) 1.25rem;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  .island-intro h1 {
+    max-width: 16ch;
+    font-size: clamp(2.6rem, 6vw, 4rem);
+  }
+
+  .island-marker {
+    min-height: 42px;
+    gap: 0.35rem;
+    padding: 0.35rem 0.55rem;
+    font-size: 0.72rem;
+  }
+
+  .island-marker-number {
+    width: 1.4rem;
+    height: 1.4rem;
+  }
+
+  .island-map-footer {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    width: calc(100% - 2rem);
+    margin: -0.35rem auto 1rem;
+    transform: none;
+  }
+
+  .island-selection {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    max-width: none;
+    margin: 0 1rem 1.25rem;
+  }
+
+  .island-profile-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .island-profile-links {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  .island-home header {
+    padding: 1rem 1rem 0.65rem;
+  }
+
+  .island-home header nav {
+    gap: 0.65rem;
+  }
+
+  .island-home .logo {
+    width: auto;
+  }
+
+  .island-home .nav-links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+    border-radius: 0.7rem;
+  }
+
+  .island-home .nav-links a {
+    flex: 1;
+    padding: 0.4rem 0.25rem;
+    font-size: 0.73rem;
+  }
+
+  .island-home .home-main > #top.island-hero {
+    padding: 0;
+  }
+
+  .island-intro {
+    padding: 2.2rem 1.15rem 1.5rem;
+  }
+
+  .island-intro h1 {
+    max-width: none;
+    font-size: clamp(2.4rem, 9vw, 3.2rem);
+  }
+
+  .island-lead {
+    font-size: 0.95rem;
+  }
+
+  .island-scene-caption,
+  .island-marker {
+    display: none;
+  }
+
+  .island-map-footer {
+    display: block;
+    padding: 0.9rem;
+    border-radius: 0.85rem;
+  }
+
+  .island-map-heading {
+    display: block;
+    margin-bottom: 0.65rem;
+    border: 0;
+  }
+
+  .island-map-heading p {
+    font-size: 0.86rem;
+  }
+
+  .island-index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.4rem;
+  }
+
+  .island-index a {
+    justify-content: flex-start;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--island-line);
+    font-size: 0.82rem;
+  }
+
+  .island-selection {
+    box-shadow: none;
+  }
+
+  .island-profile-strip {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.35rem 1.15rem;
+  }
+
+  .island-profile-links {
+    grid-column: auto;
+  }
+
+  .island-home .home-main > section:not(#top),
+  .island-home footer {
+    width: calc(100% - 2.2rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .island-marker {
+    transition: none;
+  }
+}
