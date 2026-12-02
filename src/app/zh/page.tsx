@@ -24,7 +24,7 @@ export default function ChineseHome() {
   return (
     <div lang="zh-Hant">
       <Controls locale="zh" />
-      <div className="container island-home">
+      <div className="container">
         <Navbar locale="zh" />
         <main id="main-content" className="home-main">
           <Hero locale="zh" />

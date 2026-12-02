@@ -22,7 +22,7 @@ export default function Home() {
   return (
     <>
       <Controls />
-      <div className="container island-home">
+      <div className="container">
         <Navbar />
         <main id="main-content" className="home-main">
           <Hero />
