@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { formatDate, getPosts } from "@/lib/blog";
+import BlogPostList from "@/components/BlogPostList";
 
 export const metadata: Metadata = {
   title: "Blog | Yuan-Hsiang (Oliver) Huang",
@@ -21,21 +21,15 @@ export default function EnglishBlogIndex() {
       {posts.length === 0 ? (
         <p className="bio-text">No posts yet — check back soon.</p>
       ) : (
-        <div className="post-list">
-          {posts.map((post) => (
-            <Link
-              key={post.slug}
-              href={`/en/blog/${post.slug}`}
-              className="post-item"
-            >
-              <span className="exp-date">{formatDate(post.date, "en")}</span>
-              <span className="post-title">{post.title}</span>
-              {post.description && (
-                <span className="post-desc">{post.description}</span>
-              )}
-            </Link>
-          ))}
-        </div>
+        <BlogPostList
+          posts={posts.map(({ slug, title, date, description }) => ({
+            slug,
+            title,
+            date: formatDate(date, "en"),
+            description,
+          }))}
+          locale="en"
+        />
       )}
     </section>
   );

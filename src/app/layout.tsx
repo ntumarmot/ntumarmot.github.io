@@ -1,20 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, Space_Grotesk } from "next/font/google";
+import { Huninn } from "next/font/google";
+import { AdmissionArticleAccessProvider } from "@/components/AdmissionArticleAccess";
 import "./globals.css";
 import "./portfolio-redesign.css";
+import "./warm-paper-layout.css";
 
-const archivo = Archivo({
+const huninn = Huninn({
+  weight: "400",
   subsets: ["latin"],
-  variable: "--font-archivo",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-huninn",
+  display: "swap",
 });
 
 export const viewport: Viewport = {
-  themeColor: "#f7f5f0",
+  themeColor: "#faf8f4",
 };
 
 export const metadata: Metadata = {
@@ -38,7 +37,7 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body
-        className={`${archivo.variable} ${spaceGrotesk.variable}`}
+        className={huninn.variable}
         suppressHydrationWarning
       >
         <a className="skip-link" href="#main-content">Skip to content</a>
@@ -48,7 +47,7 @@ export default function RootLayout({
             __html: `try{if(localStorage.getItem('theme')==='dark')document.body.classList.add('dark');var f=parseFloat(localStorage.getItem('fontScale'));if(f>0)document.documentElement.style.setProperty('--font-scale',f)}catch(e){}`,
           }}
         />
-        {children}
+        <AdmissionArticleAccessProvider>{children}</AdmissionArticleAccessProvider>
       </body>
     </html>
   );

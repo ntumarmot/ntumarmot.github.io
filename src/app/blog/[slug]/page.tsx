@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPosts, getPost, formatDate } from "@/lib/blog";
+import { ADMISSION_ARTICLE_SLUG } from "@/lib/admission-article";
+import AdmissionPostContent from "@/components/AdmissionPostContent";
 
 export function generateStaticParams() {
   return getPosts().map((p) => ({ slug: p.slug }));
@@ -37,12 +39,15 @@ export default async function PostPage({
 
   return (
     <article className="post">
-      <span className="exp-date">{formatDate(post.date)}</span>
-      <h1>{post.title}</h1>
-      <div
-        className="post-body"
-        dangerouslySetInnerHTML={{ __html: post.html }}
-      />
+      {slug === ADMISSION_ARTICLE_SLUG ? (
+        <AdmissionPostContent date={formatDate(post.date)} title={post.title} html={post.html} />
+      ) : (
+        <>
+          <span className="exp-date">{formatDate(post.date)}</span>
+          <h1>{post.title}</h1>
+          <div className="post-body" dangerouslySetInnerHTML={{ __html: post.html }} />
+        </>
+      )}
       <p className="links">
         <Link href="/blog">← 所有文章</Link>
         {"  ·  "}

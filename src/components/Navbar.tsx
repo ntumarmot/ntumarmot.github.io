@@ -1,5 +1,8 @@
+"use client";
+
 import Link from "next/link";
 import type { SiteLocale } from "@/lib/i18n";
+import { useAdmissionArticleAccess } from "@/components/AdmissionArticleAccess";
 
 type NavbarProps = {
   locale?: SiteLocale;
@@ -7,6 +10,7 @@ type NavbarProps = {
 };
 
 export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
+  const { registerBlogClick, resetClicks } = useAdmissionArticleAccess();
   const isZh = locale === "zh";
   const home = isZh ? "/zh" : "/";
   const navLinks = [
@@ -25,13 +29,18 @@ export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
           href={home}
           className="logo"
           aria-label={isZh ? "Oliver Huang 首頁" : "Oliver Huang home"}
+          onClick={resetClicks}
         >
           <span className="logo-mark" aria-hidden="true">OH</span>
           <span>Oliver Huang</span>
         </Link>
         <div className="nav-links">
           {navLinks.map((link) => (
-            <Link key={link.href} href={link.href}>
+            <Link
+              key={link.href}
+              href={link.href}
+              onClick={link.href === (isZh ? "/blog" : "/en/blog") ? registerBlogClick : resetClicks}
+            >
               {link.label}
             </Link>
           ))}
@@ -40,6 +49,7 @@ export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
             className="language-link"
             hrefLang={isZh ? "en" : "zh-Hant"}
             aria-label={isZh ? "切換至英文版" : "Switch to Chinese"}
+            onClick={resetClicks}
           >
             {isZh ? "EN" : "中文"}
           </Link>
