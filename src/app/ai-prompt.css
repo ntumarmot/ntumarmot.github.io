@@ -1,0 +1,66 @@
+.ai-prompt-intro {
+  max-width: 48rem;
+  margin-bottom: 1.25rem;
+  color: var(--muted);
+}
+
+.ai-prompt-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.ai-prompt-copy button {
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 0.35rem;
+  background: var(--accent-soft);
+  color: var(--accent-hi);
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.ai-prompt-copy button:hover {
+  background: var(--surface-soft);
+}
+
+.ai-prompt-copy span {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.ai-prompt-details {
+  max-width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 0.35rem;
+  background: var(--surface);
+}
+
+.ai-prompt-details summary {
+  padding: 0.9rem 1.1rem;
+  color: var(--text);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.ai-prompt-details summary:hover {
+  color: var(--accent-hi);
+}
+
+.ai-prompt-details pre {
+  max-height: min(65vh, 42rem);
+  overflow: auto;
+  padding: 1.25rem;
+  border-top: 1px solid var(--rule);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+}

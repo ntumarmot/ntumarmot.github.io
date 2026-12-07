@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { marked } from "marked";
+import { BLOG_VISIBLE } from "@/lib/blog-config";
 
 // Posts live as Markdown files in content/blog/*.md with a small frontmatter
 // block. Everything here runs at build time (static export), so fs is fine.
@@ -44,6 +45,7 @@ function parse(file: string): Omit<Post, "slug"> {
 }
 
 export function getPosts(locale: BlogLocale = "zh"): Post[] {
+  if (!BLOG_VISIBLE) return [];
   const directory = locale === "en" ? path.join(BLOG_DIR, "en") : BLOG_DIR;
   if (!fs.existsSync(directory)) return [];
   return fs

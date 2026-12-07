@@ -4,6 +4,8 @@ import { AdmissionArticleAccessProvider } from "@/components/AdmissionArticleAcc
 import "./globals.css";
 import "./portfolio-redesign.css";
 import "./warm-paper-layout.css";
+import "./stories.css";
+import "./ai-prompt.css";
 
 const huninn = Huninn({
   weight: "400",

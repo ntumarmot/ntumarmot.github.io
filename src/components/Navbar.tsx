@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { SiteLocale } from "@/lib/i18n";
 import { useAdmissionArticleAccess } from "@/components/AdmissionArticleAccess";
+import { BLOG_VISIBLE } from "@/lib/blog-config";
 
 type NavbarProps = {
   locale?: SiteLocale;
@@ -16,7 +17,8 @@ export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
   const navLinks = [
     { href: `${home}#projects`, label: isZh ? "作品" : "Work" },
     { href: `${home}#experience`, label: isZh ? "經歷" : "Experience" },
-    { href: isZh ? "/blog" : "/en/blog", label: isZh ? "文章" : "Writing" },
+    ...(BLOG_VISIBLE ? [{ href: isZh ? "/blog" : "/en/blog", label: isZh ? "文章" : "Writing" }] : []),
+    { href: isZh ? "/stories" : "/en/stories", label: isZh ? "故事" : "Stories" },
     { href: isZh ? "/courses" : "/en/courses", label: isZh ? "課程" : "Courses" },
     { href: isZh ? "/hobbies" : "/en/hobbies", label: isZh ? "興趣" : "Hobbies" },
     { href: `${home}#contact`, label: isZh ? "聯絡" : "Contact" },

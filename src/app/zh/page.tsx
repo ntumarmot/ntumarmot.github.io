@@ -8,6 +8,8 @@ import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
+import StoriesHome from "@/components/StoriesHome";
+import AIPrompt from "@/components/AIPrompt";
 
 export const metadata: Metadata = {
   title: "黃元翔（Oliver Huang）｜個人網站",
@@ -31,7 +33,9 @@ export default function ChineseHome() {
           <About locale="zh" />
           <Projects locale="zh" />
           <Experience locale="zh" />
+          <StoriesHome locale="zh" />
           <Skills locale="zh" />
+          <AIPrompt locale="zh" />
           <Contact locale="zh" />
         </main>
         <Footer locale="zh" />

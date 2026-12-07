@@ -1,0 +1,254 @@
+/* The story collection uses the same paper palette and type as the portfolio. */
+.stories-home-intro,
+.stories-lead {
+  max-width: 42rem;
+  color: var(--muted);
+  font-size: 1.12rem;
+  line-height: 1.8;
+}
+
+.stories-home-list {
+  margin: 1.6rem 0 1.2rem;
+  border-top: 1px solid var(--rule);
+}
+
+.stories-home-item {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) 5rem auto;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 4.25rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--rule);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.stories-home-item:hover,
+.stories-home-item:focus-visible {
+  color: var(--accent);
+}
+
+.story-number,
+.story-home-character,
+.story-list-character,
+.story-reading-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.story-home-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.stories-all-link,
+.story-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+
+.stories-main {
+  padding-bottom: 2rem;
+}
+
+.stories-main .stories-index {
+  padding: 0;
+}
+
+.stories-index > h1 {
+  margin: 0 0 0.7rem;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.2;
+}
+
+.stories-lead {
+  margin-bottom: 2.5rem;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+}
+
+.stories-grid > li {
+  min-width: 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.stories-grid > li:nth-child(odd) {
+  padding-right: 1.5rem;
+}
+
+.stories-grid > li:nth-child(even) {
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--rule);
+}
+
+.stories-grid a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 13rem;
+  padding: 1.4rem 0;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.stories-grid a:hover .story-list-title,
+.stories-grid a:focus-visible .story-list-title,
+.stories-grid a:hover .story-list-read,
+.stories-grid a:focus-visible .story-list-read {
+  color: var(--accent);
+}
+
+.story-list-title {
+  margin: 0.15rem 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.story-list-preview {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0.7rem 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.7;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.story-list-read {
+  margin-top: auto;
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.story-reading {
+  max-width: 45rem;
+  margin-inline: auto;
+}
+
+.story-reading-header {
+  margin: 1.4rem 0 2.4rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.story-reading-meta {
+  margin-bottom: 0.35rem;
+}
+
+.story-reading h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  line-height: 1.25;
+}
+
+.story-body {
+  font-size: clamp(1.2rem, 2vw, 1.4rem);
+  line-height: 2.1;
+  letter-spacing: 0.015em;
+}
+
+.story-body p {
+  margin: 0 0 1.5em;
+}
+
+.story-term {
+  margin: 3rem 0;
+  padding: 1.35rem 1.5rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface-soft);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.story-term h2 {
+  margin: 0 0 0.45rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.story-term-word {
+  margin-bottom: 0.35rem;
+  color: var(--text);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.story-term > p:last-child {
+  margin: 0;
+}
+
+.story-pagination {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  font-size: 1rem;
+}
+
+.story-pagination > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.story-pagination > a:last-child {
+  margin-left: auto;
+  text-align: right;
+}
+
+@media (max-width: 680px) {
+  .stories-home-item {
+    grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  }
+
+  .story-home-character {
+    display: none;
+  }
+
+  .stories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stories-grid > li:nth-child(odd),
+  .stories-grid > li:nth-child(even) {
+    padding: 0;
+    border-left: 0;
+  }
+
+  .stories-grid a {
+    min-height: 0;
+    padding: 1.3rem 0;
+  }
+
+  .story-reading-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .story-body {
+    font-size: 1.18rem;
+    line-height: 1.95;
+  }
+
+  .story-term {
+    padding: 1rem 1.1rem;
+  }
+}

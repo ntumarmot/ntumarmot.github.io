@@ -6,7 +6,10 @@ import { ADMISSION_ARTICLE_SLUG } from "@/lib/admission-article";
 import AdmissionPostContent from "@/components/AdmissionPostContent";
 
 export function generateStaticParams() {
-  return getPosts("en").map((post) => ({ slug: post.slug }));
+  const slugs = getPosts("en").map((post) => ({ slug: post.slug }));
+  // Static export needs at least one path; while the blog is hidden this
+  // placeholder renders a 404.
+  return slugs.length > 0 ? slugs : [{ slug: "_hidden" }];
 }
 
 export async function generateMetadata({
