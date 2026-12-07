@@ -25,7 +25,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getHobbyPost(slug);
   return {
-    title: post ? `${post.title} | 興趣 | 黃元翔` : "興趣 | 黃元翔",
+    title: post ? `${post.title} | 興趣 | Oliver Huang` : "興趣 | Oliver Huang",
     description: post?.description,
     alternates: { languages: { en: `/en/hobbies/${slug}`, "zh-Hant": `/hobbies/${slug}` } },
   };

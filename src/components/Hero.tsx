@@ -9,10 +9,6 @@ export default function Hero({ locale = "en" }: { locale?: SiteLocale }) {
     <section id="top">
       <h1>
         {info.name}
-        <span className="name-native">
-          {" · "}
-          {info.nameZh}
-        </span>
       </h1>
       <p className="subtitle">
         {info.title} · {info.university}

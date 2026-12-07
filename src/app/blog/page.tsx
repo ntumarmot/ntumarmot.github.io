@@ -3,7 +3,7 @@ import { getPosts, formatDate } from "@/lib/blog";
 import BlogPostList from "@/components/BlogPostList";
 
 export const metadata: Metadata = {
-  title: "文章 | 黃元翔（Oliver Huang）",
+  title: "文章 | Oliver Huang",
   description: "記錄最佳化、資料科學、學習與實作的文章。",
   alternates: { languages: { en: "/en/blog", "zh-Hant": "/blog" } },
 };

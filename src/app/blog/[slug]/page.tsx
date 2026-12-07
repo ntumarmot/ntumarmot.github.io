@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPost(slug);
   return {
-    title: post ? `${post.title} | 黃元翔` : "文章 | 黃元翔",
+    title: post ? `${post.title} | Oliver Huang` : "文章 | Oliver Huang",
     description: post?.description,
     alternates: {
       languages: {

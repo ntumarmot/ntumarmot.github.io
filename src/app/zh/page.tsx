@@ -12,8 +12,8 @@ import StoriesHome from "@/components/StoriesHome";
 import AIPrompt from "@/components/AIPrompt";
 
 export const metadata: Metadata = {
-  title: "黃元翔（Oliver Huang）｜個人網站",
-  description: "黃元翔的個人網站：資訊管理、最佳化、資料科學與軟體工程專案。",
+  title: "Oliver Huang｜個人網站",
+  description: "Oliver Huang 的個人網站：資訊管理、最佳化、資料科學與軟體工程專案。",
   alternates: {
     languages: {
       en: "/",

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { formatHobbyDate, getHobbyPosts } from "@/lib/hobbies";
 
 export const metadata: Metadata = {
-  title: "興趣 | 黃元翔",
+  title: "興趣 | Oliver Huang",
   description: "課業與工作以外的興趣與生活記錄。",
   alternates: { languages: { en: "/en/hobbies", "zh-Hant": "/hobbies" } },
 };

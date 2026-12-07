@@ -1,6 +1,5 @@
 export const personalInfo = {
   name: "Yuan-Hsiang Huang",
-  nameZh: "黃元翔",
   nickname: "Oliver",
   title: "Information Management Student",
   subtitle: "Operations Research · Data Science · Machine Learning · Deep Learning · Software Engineering",

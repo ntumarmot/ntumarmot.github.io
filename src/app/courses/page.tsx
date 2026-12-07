@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "課程 | 黃元翔（Oliver Huang）",
-  description: "黃元翔的授課內容與教材。",
+  title: "課程 | Oliver Huang",
+  description: "Oliver Huang 的授課內容與教材。",
   alternates: { languages: { en: "/en/courses", "zh-Hant": "/courses" } },
 };
 

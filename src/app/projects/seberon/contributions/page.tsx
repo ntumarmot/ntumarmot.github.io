@@ -7,9 +7,9 @@ import {
 } from "@/lib/seberon";
 
 export const metadata: Metadata = {
-  title: "黃元翔的華祺排程系統貢獻 | Oliver Huang",
+  title: "華祺排程系統貢獻 | Oliver Huang",
   description:
-    "黃元翔自 2026 年 3 月起，在華祺螺絲工廠生產排程系統中完成的資料、產能、機台分配、驗證與製令整合工作。",
+    "Oliver Huang 自 2026 年 3 月起，在華祺螺絲工廠生產排程系統中完成的資料、產能、機台分配、驗證與製令整合工作。",
 };
 
 const contextSteps = [
@@ -83,7 +83,7 @@ export default function SeberonContributionsPage() {
           ))}
         </div>
         <p className="seberon-note">
-          3 月、5 月與 6 月沒有找到以黃元翔 Git 身分提交的 commit；這只能說明缺少 Git 證據，不能證明當時完全沒有參與。
+          3 月、5 月與 6 月沒有找到以我的 Git 身分提交的 commit；這只能說明缺少 Git 證據，不能證明當時完全沒有參與。
         </p>
       </section>
 

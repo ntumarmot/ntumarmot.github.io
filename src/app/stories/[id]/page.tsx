@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const story = getStory(id);
   return {
-    title: story ? `${story.title} | 故事 | 黃元翔` : "故事 | 黃元翔",
+    title: story ? `${story.title} | 故事 | Oliver Huang` : "故事 | Oliver Huang",
     description: story?.body[0],
     alternates: { languages: { en: `/en/stories/${id}`, "zh-Hant": `/stories/${id}` } },
   };

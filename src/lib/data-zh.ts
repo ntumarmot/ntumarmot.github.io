@@ -1,6 +1,5 @@
 export const personalInfoZh = {
-  name: "黃元翔",
-  nameZh: "Yuan-Hsiang Huang",
+  name: "Oliver Huang",
   nickname: "Oliver",
   title: "資訊管理學系學生",
   subtitle: "作業研究 · 資料科學 · 機器學習 · 深度學習 · 軟體工程",
