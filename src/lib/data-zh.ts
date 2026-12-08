@@ -167,6 +167,8 @@ export const projectsZh = [
     icon: "📖",
     github: "https://github.com/ntumarmot/bible-web-app",
     demo: "https://ntumarmot.github.io/bible-web-app/",
+    image: "/projects/bible-reader/reader-desktop.jpg",
+    imageAlt: "純粹聖經閱讀器的畫面：和合本創世記第 1 章",
     caseStudy: null,
   },
 ];

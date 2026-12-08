@@ -578,6 +578,27 @@ body.dark .education-gpa { color: var(--accent); }
 .project-card-featured > :not(.project-figure) { grid-column: 1; }
 .project-card-featured .project-figure { grid-column: 2; grid-row: 1 / -1; align-self: start; }
 
+/* A full-row card with a picture uses the same text | picture split. */
+.project-grid > .project-card:last-child:nth-child(even):has(.project-figure) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.85fr);
+  grid-template-rows: repeat(8, auto) 1fr;
+  column-gap: clamp(1.5rem, 4vw, 3rem);
+}
+.project-grid > .project-card:last-child:nth-child(even):has(.project-figure) > :not(.project-figure) { grid-column: 1; }
+.project-grid > .project-card:last-child:nth-child(even):has(.project-figure) .project-figure {
+  grid-column: 2;
+  grid-row: 1 / -1;
+  align-self: start;
+}
+
+/* In a narrow card the picture sits on top. */
+.project-card .project-figure { order: -1; margin-bottom: 1.4rem; }
+.project-card-featured .project-figure,
+.project-grid > .project-card:last-child:nth-child(even):has(.project-figure) .project-figure { margin-bottom: 0; }
+/* Screenshots keep their top edge (the app's toolbar) when cropped. */
+.project-figure img { object-position: top center; }
+
 .project-figure {
   margin: 0;
   overflow: hidden;
@@ -863,8 +884,10 @@ body:has(.seberon-case) .container { max-width: var(--measure); }
   .home-main > #top.hero { grid-template-columns: 1fr; padding-top: 3rem; }
   .home-main .section-heading { grid-template-columns: 1fr; gap: 0.75rem; }
   .project-grid { grid-template-columns: 1fr; }
-  .project-card-featured { display: flex; }
-  .project-card-featured .project-figure { order: -1; margin-bottom: 1.5rem; }
+  .project-card-featured,
+  .project-grid > .project-card:last-child:nth-child(even):has(.project-figure) { display: flex; }
+  .project-card-featured .project-figure,
+  .project-grid > .project-card:last-child:nth-child(even):has(.project-figure) .project-figure { order: -1; margin-bottom: 1.5rem; }
   .education-card { grid-template-columns: 1fr; }
   .education-summary { border-right: 0; border-bottom: 1px solid var(--rule); }
 }

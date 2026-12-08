@@ -171,6 +171,8 @@ export const projects = [
     icon: "📖",
     github: "https://github.com/ntumarmot/bible-web-app",
     demo: "https://ntumarmot.github.io/bible-web-app/",
+    image: "/projects/bible-reader/reader-desktop.jpg",
+    imageAlt: "Pure Bible Reader showing Genesis chapter 1 in the Chinese Union Version",
     caseStudy: null,
   },
 ];
