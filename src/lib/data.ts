@@ -16,7 +16,7 @@ export const education = [
   {
     school: "National Taiwan University",
     degree: "Bachelor of Business Administration in Information Management (BBA in Information Management)",
-    period: "Sep. 2023 – Jan. 2027 (expected, early graduation)",
+    period: "Sep. 2023 – June 2027 (expected)",
     location: "Taipei, Taiwan",
     gpa: "3.86 / 4.3 (overall)",
     courses: [

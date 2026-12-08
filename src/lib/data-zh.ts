@@ -16,7 +16,7 @@ export const educationZh = [
   {
     school: "國立臺灣大學",
     degree: "資訊管理學系學士（BBA）",
-    period: "2023 年 9 月－預計 2027 年 1 月（提前畢業）",
+    period: "2023 年 9 月－預計 2027 年 6 月",
     location: "臺灣臺北",
     gpa: "3.86 / 4.3 (overall)",
     courses: [
