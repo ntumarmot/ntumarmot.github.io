@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
-import Controls from "@/components/Controls";
 import Experience from "@/components/Experience";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
@@ -25,7 +24,6 @@ export const metadata: Metadata = {
 export default function ChineseHome() {
   return (
     <div lang="zh-Hant">
-      <Controls locale="zh" />
       <div className="container">
         <Navbar locale="zh" />
         <main id="main-content" className="home-main">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { SiteLocale } from "@/lib/i18n";
 import { useAdmissionArticleAccess } from "@/components/AdmissionArticleAccess";
 import { BLOG_VISIBLE } from "@/lib/blog-config";
+import Controls from "@/components/Controls";
 
 type NavbarProps = {
   locale?: SiteLocale;
@@ -46,6 +47,8 @@ export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
               {link.label}
             </Link>
           ))}
+        </div>
+        <div className="nav-tools">
           <Link
             href={languageHref ?? (isZh ? "/" : "/zh")}
             className="language-link"
@@ -55,6 +58,7 @@ export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
           >
             {isZh ? "EN" : "中文"}
           </Link>
+          <Controls locale={locale} />
         </div>
       </nav>
     </header>

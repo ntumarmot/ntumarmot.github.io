@@ -37,11 +37,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
-      <body
-        className={huninn.variable}
-        suppressHydrationWarning
-      >
+    <html
+      lang="en"
+      className={huninn.variable}
+      data-scroll-behavior="smooth"
+      suppressHydrationWarning
+    >
+      {/* The font variable sits on <html> so :root's --font-body can resolve it. */}
+      <body suppressHydrationWarning>
         <a className="skip-link" href="#main-content">Skip to content</a>
         {/* Restore explicit accessibility preferences before the app paints. */}
         <script

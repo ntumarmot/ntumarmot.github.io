@@ -94,33 +94,6 @@ a:hover { color: var(--accent-hi); }
   background: transparent;
   color: var(--text);
 }
-.nav-links .language-link {
-  min-width: 0;
-  padding: 0;
-  border: 0;
-  border-bottom: 1.5px solid transparent;
-  border-radius: 0;
-  background: transparent;
-  color: var(--text);
-  font-size: 1.1rem;
-  font-weight: 600;
-}
-.nav-links .language-link:hover { border-bottom-color: var(--accent); background: transparent; }
-
-.controls {
-  top: 0.75rem;
-  right: max(1.25rem, calc((100vw - 76rem) / 2));
-  bottom: auto;
-  gap: 0.35rem;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-}
-.font-control,
-.toggle { border: 1px solid var(--rule); border-radius: 0.35rem; background: var(--surface); }
-
 .home-main > section,
 .home-main > section:not(#top),
 main > section,
@@ -334,7 +307,6 @@ footer { padding: 2.5rem 0; color: var(--faint); }
 
 @media (max-width: 680px) {
   .container { padding-inline: 1.25rem; }
-  .controls { position: static; width: fit-content; margin: 0.75rem 1.25rem 0 auto; }
   .container > header { padding-top: 1.5rem; margin-bottom: 2.5rem; }
   .nav-links { display: flex; width: 100%; justify-content: flex-start; }
   .home-main > #top { padding: 0; }
@@ -349,4 +321,97 @@ footer { padding: 2.5rem 0; color: var(--faint); }
   main > section,
   .post,
   .course-detail { padding: 0; }
+}
+
+/* Navigation: logo · links · tools (language, text size, theme) ---- */
+.container > header > nav {
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.container > header > nav .logo { flex: none; white-space: nowrap; }
+.container > header > nav .nav-links {
+  flex: 0 1 auto;
+  min-width: 0;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  margin-left: auto;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.container > header > nav .nav-links::-webkit-scrollbar { display: none; }
+.nav-links a { flex: none; white-space: nowrap; }
+
+.nav-tools {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 0.4rem;
+  padding-left: 1.1rem;
+  border-left: 1px solid var(--rule);
+}
+.nav-tools .language-link {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  color: var(--text);
+  border-bottom: 1.5px solid transparent;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.nav-tools .language-link:hover,
+.nav-tools .language-link:focus-visible { color: var(--text); border-bottom-color: var(--accent); }
+
+/* The display controls sit inline in the nav, not floating over the page. */
+.controls {
+  position: static;
+  inset: auto;
+  z-index: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+.controls .font-control,
+.controls .toggle { border: 0; border-radius: 0; background: transparent; }
+.controls .font-control button {
+  min-width: 30px;
+  height: 36px;
+  padding: 0 0.3rem;
+  border-radius: 0.35rem;
+  font-size: 0.85rem;
+}
+.controls .toggle { width: 44px; height: 36px; }
+.controls .toggle .slider { inset: 9px 4px; }
+.controls .toggle .slider::before { width: 14px; height: 14px; top: 2px; left: 3px; box-shadow: none; }
+.controls .toggle input:checked + .slider::before { transform: translateX(16px); }
+
+/* Narrow screens: logo and tools share the first row; the links become one
+   horizontally scrollable row instead of wrapping. */
+@media (max-width: 960px) {
+  .container > header > nav { flex-wrap: wrap; align-items: center; row-gap: 0.35rem; }
+  .container > header > nav .logo { order: 1; width: auto; flex: 1 1 auto; }
+  .nav-tools { order: 2; margin-left: 0; padding-left: 0; border-left: 0; }
+  .container > header > nav .nav-links {
+    order: 3;
+    flex: 1 0 100%;
+    margin-left: 0;
+    gap: 0 1.25rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .container > header > nav { padding-bottom: 0.6rem; }
+  .container > header > nav .logo { font-size: 1.2rem; }
+  .nav-tools { gap: 0.25rem; }
+  .nav-tools .language-link { font-size: 1rem; }
+  .nav-links a { font-size: 1rem; }
 }

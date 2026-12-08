@@ -1,4 +1,3 @@
-import Controls from "@/components/Controls";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
@@ -9,7 +8,6 @@ export default function CoursesLayout({
 }) {
   return (
     <>
-      <Controls locale="zh" />
       <div className="container">
         <Navbar locale="zh" languageHref="/en/courses" />
         <main id="main-content" lang="zh-Hant">{children}</main>
