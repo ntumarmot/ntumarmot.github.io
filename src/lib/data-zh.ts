@@ -107,6 +107,8 @@ export const projectsZh = [
     github: null,
     demo: null,
     caseStudy: "/projects/seberon",
+    image: "/projects/seberon/machine_1.jpg",
+    imageAlt: "華祺工廠現場的打頭機台",
   },
   {
     id: "ubike",

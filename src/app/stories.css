@@ -30,25 +30,35 @@
 }
 
 .story-number,
-.story-home-character,
-.story-list-character,
 .story-reading-meta {
+  color: var(--accent);
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+}
+
+.story-home-character,
+.story-list-character {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
 }
 
 .story-home-title {
-  font-size: 1.2rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
   font-weight: 600;
 }
+
+.stories-home-item:hover,
+.stories-home-item:focus-visible { background: var(--surface); }
 
 .stories-all-link,
 .story-back {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 1rem;
-  font-weight: 600;
+  font-family: var(--font-code);
+  font-size: 0.85rem;
+  font-weight: 500;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25em;
 }
@@ -114,6 +124,7 @@
 
 .story-list-title {
   margin: 0.15rem 0;
+  font-family: var(--font-display);
   font-size: 1.4rem;
   font-weight: 600;
   line-height: 1.4;
@@ -133,8 +144,9 @@
 .story-list-read {
   margin-top: auto;
   color: var(--accent);
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  font-weight: 500;
 }
 
 .story-reading {
@@ -180,8 +192,10 @@
 .story-term h2 {
   margin: 0 0 0.45rem;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-family: var(--font-code);
+  font-size: 0.78rem;
   font-weight: 500;
+  letter-spacing: 0.04em;
 }
 
 .story-term-word {

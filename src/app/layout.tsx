@@ -1,21 +1,34 @@
 import type { Metadata, Viewport } from "next";
-import { Huninn } from "next/font/google";
+import { Inter, Inter_Tight, JetBrains_Mono } from "next/font/google";
 import { AdmissionArticleAccessProvider } from "@/components/AdmissionArticleAccess";
 import "./globals.css";
 import "./portfolio-redesign.css";
-import "./warm-paper-layout.css";
+import "./theme.css";
 import "./stories.css";
 import "./ai-prompt.css";
 
-const huninn = Huninn({
-  weight: "400",
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-huninn",
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const interTight = Inter_Tight({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-inter-tight",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-mono",
   display: "swap",
 });
 
 export const viewport: Viewport = {
-  themeColor: "#faf8f4",
+  themeColor: "#f3f1eb",
 };
 
 export const metadata: Metadata = {
@@ -39,11 +52,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={huninn.variable}
+      className={`${inter.variable} ${interTight.variable} ${jetbrainsMono.variable}`}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
-      {/* The font variable sits on <html> so :root's --font-body can resolve it. */}
+      {/* Font variables sit on <html> so :root's --font-* tokens can resolve them. */}
       <body suppressHydrationWarning>
         <a className="skip-link" href="#main-content">Skip to content</a>
         {/* Restore explicit accessibility preferences before the app paints. */}

@@ -108,6 +108,8 @@ export const projects = [
     github: null,
     demo: null,
     caseStudy: "/projects/seberon",
+    image: "/projects/seberon/machine_1.jpg",
+    imageAlt: "Header machines on the Huachi factory floor",
   },
   {
     id: "ubike",

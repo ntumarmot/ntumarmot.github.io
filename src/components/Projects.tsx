@@ -21,6 +21,17 @@ export default function Projects({ locale = "en" }: { locale?: SiteLocale }) {
             key={project.id}
             className={`project-card${index === 0 ? " project-card-featured" : ""}`}
           >
+            {"image" in project && typeof project.image === "string" && (
+              <figure className="project-figure">
+                {/* Static export: plain img keeps the file path as-is. */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={project.image}
+                  alt={"imageAlt" in project && typeof project.imageAlt === "string" ? project.imageAlt : ""}
+                  loading="lazy"
+                />
+              </figure>
+            )}
             <div className="project-meta">
               <span>{String(index + 1).padStart(2, "0")}</span>
               <span className={`project-status status-${project.statusColor}`}>

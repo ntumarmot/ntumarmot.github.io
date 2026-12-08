@@ -14,38 +14,50 @@
 
 .ai-prompt-copy button {
   min-height: 44px;
-  padding: 0.5rem 1rem;
-  border: 1px solid var(--accent);
-  border-radius: 0.35rem;
-  background: var(--accent-soft);
-  color: var(--accent-hi);
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--text);
+  border-radius: 2px;
+  background: var(--text);
+  color: var(--bg);
   font: inherit;
-  font-size: 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
   cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease;
 }
 
 .ai-prompt-copy button:hover {
-  background: var(--surface-soft);
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .ai-prompt-copy span {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-family: var(--font-code);
+  font-size: 0.8rem;
 }
 
 .ai-prompt-details {
   max-width: 100%;
   border: 1px solid var(--rule);
-  border-radius: 0.35rem;
+  border-radius: 0;
   background: var(--surface);
 }
 
 .ai-prompt-details summary {
   padding: 0.9rem 1.1rem;
   color: var(--text);
-  font-size: 1.1rem;
+  font-family: var(--font-code);
+  font-size: 0.82rem;
+  font-weight: 500;
+  list-style: none;
   cursor: pointer;
 }
+
+.ai-prompt-details summary::-webkit-details-marker { display: none; }
+.ai-prompt-details summary::after { content: "+"; margin-left: 0.5rem; color: var(--accent); }
+.ai-prompt-details[open] summary::after { content: "−"; }
 
 .ai-prompt-details summary:hover {
   color: var(--accent-hi);
@@ -57,9 +69,9 @@
   padding: 1.25rem;
   border-top: 1px solid var(--rule);
   color: var(--text);
-  font: inherit;
-  font-size: 1rem;
-  line-height: 1.75;
+  font-family: var(--font-code);
+  font-size: 0.86rem;
+  line-height: 1.8;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   user-select: text;
