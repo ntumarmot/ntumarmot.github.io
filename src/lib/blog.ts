@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { marked } from "marked";
-import { BLOG_VISIBLE } from "@/lib/blog-config";
+import { BLOG_VISIBLE, HIDDEN_POSTS } from "@/lib/blog-config";
 
 // Posts live as Markdown files in content/blog/*.md with a small frontmatter
 // block. Everything here runs at build time (static export), so fs is fine.
@@ -52,6 +52,7 @@ export function getPosts(locale: BlogLocale = "zh"): Post[] {
     .readdirSync(directory)
     // Skip files starting with "_" — templates and drafts.
     .filter((f) => f.endsWith(".md") && !f.startsWith("_"))
+    .filter((f) => !HIDDEN_POSTS.includes(f.replace(/\.md$/, "")))
     .map((f) => ({ slug: f.replace(/\.md$/, ""), ...parse(path.join(directory, f)) }))
     .sort((a, b) => b.date.localeCompare(a.date));
 }
