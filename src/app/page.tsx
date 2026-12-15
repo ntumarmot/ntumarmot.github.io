@@ -1,41 +1,42 @@
-import Navbar from "@/components/Navbar";
-import Hero from "@/components/Hero";
+import type { Metadata } from "next";
 import About from "@/components/About";
-import Projects from "@/components/Projects";
-import Experience from "@/components/Experience";
-import Skills from "@/components/Skills";
-import StoriesHome from "@/components/StoriesHome";
 import AIPrompt from "@/components/AIPrompt";
 import Contact from "@/components/Contact";
+import Experience from "@/components/Experience";
 import Footer from "@/components/Footer";
-import type { Metadata } from "next";
+import Hero from "@/components/Hero";
+import Navbar from "@/components/Navbar";
+import Projects from "@/components/Projects";
+import Skills from "@/components/Skills";
+import StoriesHome from "@/components/StoriesHome";
 
+// The site opens in Chinese; the English homepage lives at /en.
 export const metadata: Metadata = {
+  title: "Oliver Huang｜個人網站",
+  description: "Oliver Huang 的個人網站：資訊管理、最佳化、資料科學與軟體工程專案。",
   alternates: {
     languages: {
-      en: "/",
-      "zh-Hant": "/zh",
+      "zh-Hant": "/",
+      en: "/en",
     },
   },
 };
 
 export default function Home() {
   return (
-    <>
-      <div className="container">
-        <Navbar />
-        <main id="main-content" className="home-main">
-          <Hero />
-          <About />
-          <Projects />
-          <Experience />
-          <StoriesHome />
-          <Skills />
-          <AIPrompt />
-          <Contact />
-        </main>
-        <Footer />
-      </div>
-    </>
+    <div className="container">
+      <Navbar locale="zh" />
+      <main id="main-content" className="home-main">
+        <Hero locale="zh" />
+        <About locale="zh" />
+        <Projects locale="zh" />
+        <Experience locale="zh" />
+        <StoriesHome locale="zh" />
+        <Skills locale="zh" />
+        <AIPrompt locale="zh" />
+        <Contact locale="zh" />
+      </main>
+      <Footer locale="zh" />
+    </div>
   );
 }

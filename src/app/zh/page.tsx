@@ -1,43 +1,24 @@
 import type { Metadata } from "next";
-import About from "@/components/About";
-import Contact from "@/components/Contact";
-import Experience from "@/components/Experience";
-import Footer from "@/components/Footer";
-import Hero from "@/components/Hero";
-import Navbar from "@/components/Navbar";
-import Projects from "@/components/Projects";
-import Skills from "@/components/Skills";
-import StoriesHome from "@/components/StoriesHome";
-import AIPrompt from "@/components/AIPrompt";
+import Link from "next/link";
 
+// The Chinese homepage moved from /zh to /. GitHub Pages serves static files
+// only, so this page sends visitors on with an instant meta refresh (React
+// hoists the <meta> into <head>) and keeps a plain link as a fallback.
 export const metadata: Metadata = {
   title: "Oliver Huang｜個人網站",
-  description: "Oliver Huang 的個人網站：資訊管理、最佳化、資料科學與軟體工程專案。",
-  alternates: {
-    languages: {
-      en: "/",
-      "zh-Hant": "/zh",
-    },
-  },
+  robots: { index: false },
+  alternates: { canonical: "/" },
 };
 
-export default function ChineseHome() {
+export default function OldChineseHome() {
   return (
-    <div lang="zh-Hant">
-      <div className="container">
-        <Navbar locale="zh" />
-        <main id="main-content" className="home-main">
-          <Hero locale="zh" />
-          <About locale="zh" />
-          <Projects locale="zh" />
-          <Experience locale="zh" />
-          <StoriesHome locale="zh" />
-          <Skills locale="zh" />
-          <AIPrompt locale="zh" />
-          <Contact locale="zh" />
-        </main>
-        <Footer locale="zh" />
-      </div>
-    </div>
+    <>
+      <meta httpEquiv="refresh" content="0;url=/" />
+      <main className="container" style={{ paddingBlock: "4rem" }}>
+        <p>
+          中文首頁已移到 <Link href="/">首頁</Link>。
+        </p>
+      </main>
+    </>
   );
 }

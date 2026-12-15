@@ -14,7 +14,7 @@ type NavbarProps = {
 export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
   const { registerBlogClick, resetClicks } = useAdmissionArticleAccess();
   const isZh = locale === "zh";
-  const home = isZh ? "/zh" : "/";
+  const home = isZh ? "/" : "/en";
   const navLinks = [
     { href: `${home}#projects`, label: isZh ? "作品" : "Work" },
     { href: `${home}#experience`, label: isZh ? "經歷" : "Experience" },
@@ -50,7 +50,7 @@ export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
         </div>
         <div className="nav-tools">
           <Link
-            href={languageHref ?? (isZh ? "/" : "/zh")}
+            href={languageHref ?? (isZh ? "/en" : "/")}
             className="language-link"
             hrefLang={isZh ? "en" : "zh-Hant"}
             aria-label={isZh ? "切換至英文版" : "Switch to Chinese"}

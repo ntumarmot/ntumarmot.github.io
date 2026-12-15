@@ -32,15 +32,15 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Yuan-Hsiang (Oliver) Huang | NTU Information Management",
-  description:
-    "Personal website of Yuan-Hsiang Huang — NTU IM student specializing in Operations Research, Optimization, and Data Science.",
+  title: "Oliver Huang｜個人網站",
+  description: "Oliver Huang 的個人網站：資訊管理、最佳化、資料科學與軟體工程專案。",
   keywords: ["Yuan-Hsiang Huang", "Oliver Huang", "NTU", "Information Management", "Operations Research", "Data Science"],
   authors: [{ name: "Yuan-Hsiang Huang" }],
   openGraph: {
-    title: "Yuan-Hsiang (Oliver) Huang",
-    description: "NTU IM Student · Operations Research · Data Science",
+    title: "Oliver Huang｜個人網站",
+    description: "臺大資訊管理學系 · 作業研究 · 資料科學",
     type: "website",
+    locale: "zh_TW",
   },
 };
 
@@ -51,7 +51,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="zh-Hant"
       className={`${inter.variable} ${interTight.variable} ${jetbrainsMono.variable}`}
       data-scroll-behavior="smooth"
       suppressHydrationWarning

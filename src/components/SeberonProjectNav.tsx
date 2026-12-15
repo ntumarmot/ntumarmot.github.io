@@ -33,7 +33,7 @@ export default function SeberonProjectNav({
       >
         {isZh ? "我的貢獻" : "My contributions"}
       </Link>
-      <Link href={isZh ? "/zh#projects" : "/#projects"}>
+      <Link href={isZh ? "/#projects" : "/en#projects"}>
         {isZh ? "回作品列表" : "Back to projects"}
       </Link>
       <Link href={counterpartHref} hrefLang={isZh ? "en" : "zh-Hant"}>
