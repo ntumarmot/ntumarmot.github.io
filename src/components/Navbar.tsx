@@ -23,6 +23,7 @@ export default function Navbar({ locale = "en", languageHref }: NavbarProps) {
     { href: isZh ? "/courses" : "/en/courses", label: isZh ? "課程" : "Courses" },
     { href: isZh ? "/hobbies" : "/en/hobbies", label: isZh ? "興趣" : "Hobbies" },
     { href: `${home}#contact`, label: isZh ? "聯絡" : "Contact" },
+    { href: "/japanese", label: "Japanese" }, // Chinese-only page, shared by both locales
   ];
 
   return (
