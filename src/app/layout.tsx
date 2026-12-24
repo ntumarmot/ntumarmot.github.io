@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Inter_Tight, JetBrains_Mono } from "next/font/google";
 import { AdmissionArticleAccessProvider } from "@/components/AdmissionArticleAccess";
+import Snow from "@/components/Snow";
 import "./globals.css";
 import "./portfolio-redesign.css";
 import "./theme.css";
@@ -66,6 +67,7 @@ export default function RootLayout({
           }}
         />
         <AdmissionArticleAccessProvider>{children}</AdmissionArticleAccessProvider>
+        <Snow />
       </body>
     </html>
   );
