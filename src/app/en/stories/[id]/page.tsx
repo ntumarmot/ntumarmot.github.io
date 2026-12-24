@@ -5,6 +5,8 @@ import StoryReading from "@/components/StoryReading";
 import { getStory, stories } from "@/lib/stories";
 
 export function generateStaticParams() {
+  // Static export needs at least one path, even while the stories are hidden.
+  if (stories.length === 0) return [{ id: "__placeholder__" }];
   return stories.map((story) => ({ id: String(story.id) }));
 }
 

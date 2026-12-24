@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import StoriesIndex from "@/components/StoriesIndex";
 import StoriesShell from "@/components/StoriesShell";
+import { STORIES_VISIBLE } from "@/lib/stories-config";
 
 export const metadata: Metadata = {
   title: "故事 | Oliver Huang",
@@ -9,5 +11,6 @@ export const metadata: Metadata = {
 };
 
 export default function StoriesPage() {
+  if (!STORIES_VISIBLE) notFound();
   return <StoriesShell locale="zh" languageHref="/en/stories"><StoriesIndex locale="zh" /></StoriesShell>;
 }

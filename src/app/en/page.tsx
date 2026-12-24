@@ -5,6 +5,7 @@ import Projects from "@/components/Projects";
 import Experience from "@/components/Experience";
 import Skills from "@/components/Skills";
 import StoriesHome from "@/components/StoriesHome";
+import { STORIES_VISIBLE } from "@/lib/stories-config";
 import AIPrompt from "@/components/AIPrompt";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -37,7 +38,7 @@ export default function EnglishHome() {
           <About />
           <Projects />
           <Experience />
-          <StoriesHome />
+          {STORIES_VISIBLE && <StoriesHome />}
           <Skills />
           <AIPrompt />
           <Contact />

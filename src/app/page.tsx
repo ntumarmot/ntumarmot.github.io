@@ -9,6 +9,7 @@ import Navbar from "@/components/Navbar";
 import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
 import StoriesHome from "@/components/StoriesHome";
+import { STORIES_VISIBLE } from "@/lib/stories-config";
 
 // The site opens in Chinese; the English homepage lives at /en.
 export const metadata: Metadata = {
@@ -31,7 +32,7 @@ export default function Home() {
         <About locale="zh" />
         <Projects locale="zh" />
         <Experience locale="zh" />
-        <StoriesHome locale="zh" />
+        {STORIES_VISIBLE && <StoriesHome locale="zh" />}
         <Skills locale="zh" />
         <AIPrompt locale="zh" />
         <Contact locale="zh" />
