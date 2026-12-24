@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { formatHobbyDate, getHobbyPosts } from "@/lib/hobbies";
+import { formatHobbyDate, getHobbyPosts, HOBBY_TAGS } from "@/lib/hobbies";
 
 export const metadata: Metadata = {
   title: "興趣 | Oliver Huang",
@@ -16,9 +16,11 @@ export default function HobbiesPage() {
       <h1 id="hobbies-title">興趣</h1>
       <p className="subtitle">課業與工作以外的興趣與生活記錄。</p>
 
-      {posts.length === 0 ? (
-        <p className="bio-text">目前還沒有興趣文章，之後再回來看看。</p>
-      ) : (
+      <ul className="hobby-tags">
+        {HOBBY_TAGS.zh.map((tag) => <li key={tag}>#{tag}</li>)}
+      </ul>
+
+      {posts.length > 0 && (
         <div className="post-list">
           {posts.map((post) => (
             <Link

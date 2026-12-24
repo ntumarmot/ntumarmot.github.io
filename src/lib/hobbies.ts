@@ -7,6 +7,12 @@ import { marked } from "marked";
 const HOBBIES_DIR = path.join(process.cwd(), "content/hobbies");
 export type HobbyLocale = "zh" | "en";
 
+// Shown as hashtags at the top of the hobbies page.
+export const HOBBY_TAGS: Record<HobbyLocale, readonly string[]> = {
+  zh: ["推理小說", "動畫", "輕小說"],
+  en: ["DetectiveFiction", "Anime", "LightNovels"],
+};
+
 export type HobbyPost = {
   slug: string;
   title: string;
